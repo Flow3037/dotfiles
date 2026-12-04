@@ -1,11 +1,10 @@
-// HP V22 on the left, AOC Q27G11E on the right
-output "HDMI-A-1" {
+output "HP Inc. HP V22 CN415112HF" {
     mode "1920x1080@60.000"
     scale 1
     position x=0 y=180
 }
 
-output "DP-2" {
+output "PNP(AOC) Q27G11E AH11509Z17229" {
     mode "2560x1440@180.000"
     scale 1
     position x=1920 y=0
